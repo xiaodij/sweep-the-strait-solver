@@ -1,0 +1,6 @@
+node_modules/
+ffmpeg.exe
+videos/
+*.webm
+minesweeper_solver.mp4
+.claude/
